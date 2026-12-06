@@ -1,0 +1,9 @@
+{
+  "name": "makhazen-system",
+  "private": true,
+  "description": "منظومة مخازن — أداة ختم الأيقونة ومعلومات الإصدار على ملف exe",
+  "license": "MIT",
+  "devDependencies": {
+    "resedit": "^1.7.0"
+  }
+}
